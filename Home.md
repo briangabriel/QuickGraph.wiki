@@ -15,7 +15,7 @@
 
 ##### NuGet Instructions
 
-* {{PM> Install-Package QuickGraph}}
+* `PM> Install-Package QuickGraph}}`
 
 ##### A simple example
 This example takes a DataSet, builds the graph of table and constraints from the schema and computes the table topological sort (useful to figure order to populate a database):
@@ -37,12 +37,10 @@ foreach(DataTable table in graph.TopologicalSort()) // applies a topological sor
 * QuickGraph 2.0 introduced support for generic graph data structures
 * The original QuickGraph for .net 1.0 was posted on [CodeProject](http://www.codeproject.com/cs/miscctrl/quickgraph.asp) in  8 Dec 2003. It was time to do a refresh and make the graph generic.
 
-The design of QuickGraph is inspired from the [Boost Graph Library](Boost-Graph-Library).
+The design of QuickGraph is inspired from the [Boost Graph Library](http://www.boost.org/libs/graph/doc/).
 
 ##### Where to go next?
 
 * [Developer Manual](Developer-Manual)
 * [FAQ](FAQ)
 * [Peli's blog](http://blog.dotnetwiki.org)
-
-**Please use the discussions section to leave messages. Since there are no notifications for wiki comments, they will likely never be read**
