@@ -33,7 +33,7 @@ dfs.Compute();
 ```
 
 * `InitializeVertex` event is triggered on each vertex, 
-![](Depth First Search Example_dfs1.png)
+![](Depth_First_Search_Example_dfs1.png)
 * Visiting `u` vertex yields to the following event triggers: 
 	* `StartVertex(u)`, 
 	* `DiscoverVertex(v)`, 
