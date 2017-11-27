@@ -33,25 +33,25 @@ dfs.Compute();
 ```
 
 * `InitializeVertex` event is triggered on each vertex, 
-![](Depth_First_Search_Example_dfs1.png)
+![](dfs1.png)
 * Visiting `u` vertex yields to the following event triggers: 
 	* `StartVertex(u)`, 
 	* `DiscoverVertex(v)`, 
 	* `ExamineEdge(u,v)`, 
 	* `TreeEdge(u,v)`
-![](Depth First Search Example_dfsvisit.png) 
+![](dfsvisit.png) 
 * Visiting `v` vertex, 
-![](Depth First Search Example_dfsvisitv.png)
+![](dfsvisitv.png)
 * Visiting `y` vertex, 
-![](Depth First Search Example_dfsvisity.png)
+![](dfsvisity.png)
 * Visiting `x` vertex. The edge `(x,v)` is a [back edge](back-edge), i.e. it points to a gray vertex. Since there are no more out-edges to explorer, the vertex is finished and blacked.
-![](Depth First Search Example_dfsvisitx.png)
+![](dfsvisitx.png)
 * Finishing u vertex.  The edge `(u,x)` is a cross-edge because it points to a black vertex (x).
-![](Depth First Search Example_dfsfinish.png)
+![](dfsfinish.png)
 * Since `w` was not reachable from `u`, the search is restarted. 
-![](Depth First Search Example_dfsvisitw.png)
+![](dfsvisitw.png)
 * Finishing graph 
-![](Depth First Search Example_dfsfinishvertex.png)
+![](dfsfinishvertex.png)
  The figures above show when the events are called. The events are used by the observers to record data. For example, using the [TreeEdge](TreeEdge) event one can extract a tree out of the graph. The tree is recorded under the form of a dictionary associating each vertex with it’s predecessor edge:
 ```cs
 dfs.TreeEdge += new EdgeEventArgs<Vertex,Edge>(this.treeEdge);

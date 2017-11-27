@@ -2,7 +2,7 @@
 
 This is intended to refresh these notions for those who have not played with them recently. It is also intended to specify the standards names used in the project and the library itself. As much as possible, QuickGraph naming convention follows the standard of graph theory naming.
  
-![](graph theory reminder_graphconcepts.png)
+![](graphconcepts.png)
 
 ##### Directed Graph, Vertex, Edges
 

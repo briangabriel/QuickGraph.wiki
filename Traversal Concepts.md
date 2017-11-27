@@ -13,4 +13,4 @@ Each of these interfaces is described below (generic arguments have been omitted
 * `IVertexAndEdgeListGraph` merges IVertexListGraph and IEdgeListGraph functionalities
 * `IBidirectionalGraph` defines a vertex list graph that also publishes the in-edges. Such graph can be used to explore a graph in a both directions.
 
-![](Traversal Concepts_TraversalInterfaces.png)
+![](TraversalInterfaces.png)
