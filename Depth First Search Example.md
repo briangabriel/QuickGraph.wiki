@@ -52,7 +52,8 @@ dfs.Compute();
 ![](dfsvisitw.png)
 * Finishing graph 
 ![](dfsfinishvertex.png)
- The figures above show when the events are called. The events are used by the observers to record data. For example, using the [TreeEdge](TreeEdge) event one can extract a tree out of the graph. The tree is recorded under the form of a dictionary associating each vertex with it’s predecessor edge:
+ 
+The figures above show when the events are called. The events are used by the observers to record data. For example, using the [TreeEdge](TreeEdge) event one can extract a tree out of the graph. The tree is recorded under the form of a dictionary associating each vertex with it’s predecessor edge:
 ```cs
 dfs.TreeEdge += new EdgeEventArgs<Vertex,Edge>(this.treeEdge);
 
