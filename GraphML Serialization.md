@@ -37,7 +37,7 @@ class IntEdge : Edge<int> {
 }
 ```
 
-Default values can also be specified for the properties by using the {{DefaultValueAttribute}} attribute:
+Default values can also be specified for the properties by using the `DefaultValueAttribute` attribute:
 ```cs
    ...
    [XmlAttribute("name")](XmlAttribute(_name_))
